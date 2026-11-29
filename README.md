@@ -2,25 +2,34 @@
 
 **Status: concept only — this repository contains no tool implementation.**
 
-The repository contains project documentation, license, ignore configuration,
-and scope tests. Despite the name, it does not provide scanners, log analysis,
-threat hunting, AI models, payload analysis, or a command-line interface.
-There is no application installation or runtime launch command.
+This repository documents a proposed collection of defensive security tools.
+It does not contain an implementation.
 
-## Future scope
+## Scope
 
-If development resumes, choose a narrow, defensive, offline use case first.
-Define authorized inputs, synthetic fixtures, expected outputs, privacy
-limits, and tests before adding dependencies or describing a capability as
-implemented.
+The repository contains documentation, license and ignore configuration, and
+scope tests. It does not provide scanners, log analysis, threat hunting, AI
+models, payload analysis, or a command-line interface.
 
-## Validation
+## Requirements
 
-The repository's scope check uses only the Python standard library:
+No runtime dependencies are required.
+
+## Run
+
+There is no application installation or runtime launch command. There is no
+executable application.
+
+## Tests
+
+Run the scope tests with:
 
 ```powershell
 python -m unittest discover -s tests -v
 ```
 
-This check verifies the documented concept-only status; it is not a test of a
-security tool.
+## Limitations
+
+This is a concept repository, not a working security toolkit. Future work
+should define narrow offline inputs, synthetic fixtures, privacy limits,
+expected outputs, dependencies, and tests before describing features.
